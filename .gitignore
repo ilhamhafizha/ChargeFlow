@@ -1,5 +1,6 @@
 HELP.md
 /readme.md
+/README.adoc
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
