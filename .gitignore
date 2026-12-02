@@ -1,6 +1,15 @@
 HELP.md
-/readme.md
+/readme.internal.md
 /README.adoc
+*.[pP][dD][fF]
+*.[hH][tT][mM][lL]
+*.[hH][tT][mM]
+
+# Local ChargeFlow simulator assets
+/src/main/resources/static/simulator.css
+/src/main/resources/static/simulator.js
+/src/main/resources/static/charging-bay.jpg
+
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
